@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.campaign_runtime/
+/output.csv
+/code.zip
+/agent-trace.zip
+/chat_transcript.zip
+/agent-trace/
+/log.txt
+/submission-stage/
+/code/evaluation/traces.jsonl
