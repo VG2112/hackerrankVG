@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+# Local challenge submission artifacts
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/log.txt
+/code/evaluation/scored-agent-traces.jsonl
+/dataset
