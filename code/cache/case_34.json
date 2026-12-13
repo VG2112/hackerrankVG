@@ -1,0 +1,1 @@
+{"allocations": [], "unallocated_budget_usd": 0.0, "decision_metrics": [], "creative_recommendations": [], "comparisons": [], "evidence_refs": [{"source_id": "case_34", "detail": "Case request with budget and constraints"}], "rationale": "No eligible ad-scope combinations meet the seven_day_uninstall_rate <= 10.0% limit. Full budget $0.00 unallocated."}
