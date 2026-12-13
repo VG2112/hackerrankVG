@@ -1,0 +1,84 @@
+{
+  "challenge": "HackerRank Orchestrate December 2026",
+  "starter_checkout": "44cc3a7d4938176de59dc28420d9ce95839f380a",
+  "duration_seconds": 16.056,
+  "configuration": {
+    "python": "3.11.9",
+    "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffmpeg_sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "offline": true,
+    "vision_model": null,
+    "prompt_version": "creative-observation-v1",
+    "persistent_cache": false,
+    "pillow": "11.3.0"
+  },
+  "usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0,
+    "by_model": {},
+    "observations": {
+      "catalog_record": 126,
+      "reviewed_manifest": 88,
+      "unavailable": 4,
+      "local_decode": 2
+    }
+  },
+  "scored_cases": 500,
+  "judgment_verdicts": {
+    "checks_clear": 475,
+    "review": 25
+  },
+  "hard_failures": 0,
+  "unallocated_budget_usd": 9458,
+  "output": {
+    "file": "output.csv",
+    "sha256": "69ed7b66c5949dc291df090b1d5cc1f112f2b222a91d8a64c023c1737da004c8"
+  },
+  "trace": {
+    "file": "runs/revised/traces.jsonl",
+    "sha256": "c290b460e02eff25e6ced8b18daca2df4ed52346deb938873b8edd821835d553"
+  },
+  "structured_input_sha256": {
+    "dataset/ab_tests.sqlite": "b6710b43a4bdd51d917506df2896c56ee8331ae3c1e54def7d15923df96a1cb9",
+    "dataset/ad_limits.sqlite": "eac1f09d82df866917ae7a4fd39e9e1f7ec14fd65e8f28cc3034b931868c15e2",
+    "dataset/ads.sqlite": "1d643d1cacc879c695c28936f6e266aba109cc5faaf305ee978781b0387c9d1a",
+    "dataset/campaign_briefs/amazon.md": "05d360b3d8222b3f64a3e7872cc8d9cc795aa127b46879b36a8f96be2a585f0d",
+    "dataset/campaign_briefs/amul.md": "a14e05521cf02ed71c990100dfe157c08eb9fd5647345e155240bef1a3b04137",
+    "dataset/campaign_briefs/apple.md": "4d733b55cde6ac15203d850c657c82db3dca3629e0ed30b12bd791e70715afc2",
+    "dataset/campaign_briefs/att.md": "d32de9be75bee0ac9acf9eed265d8c6121074b2ef7566b9370e6c3b8ffd7cc08",
+    "dataset/campaign_briefs/barnes-and-noble.md": "db02299a26da24526eeba7fb15d969383d66ab82be56e6bb683c295afb46d246",
+    "dataset/campaign_briefs/bose.md": "c268a0c4d1978ffa9ebcf8e33f9d88e19fdae0601a428f937d56fc3c2b598b0a",
+    "dataset/campaign_briefs/cadbury.md": "b7681b236b0a682037d25ba2c83d27feb1e648e4a7f793b9596b7e8bbed5272a",
+    "dataset/campaign_briefs/chagee.md": "cff147af40148323da0c06a1954bfefcf1ac98a27e3cfa8b986abeab763ae475",
+    "dataset/campaign_briefs/cursor.md": "c911cf2dd4001220fe43ffecbd600f7a5dca293eeece80bb622ee646b01890bf",
+    "dataset/campaign_briefs/dailyobjects.md": "7c424f81060ed91a7ca5e4ac1d0bef0aab1842cca729ebb587ebc532df664de6",
+    "dataset/campaign_briefs/draftkings.md": "40323af72b8fd918343e18ba89cbe1fafbf59f20b064fbee0a47ecbf7bb6d455",
+    "dataset/campaign_briefs/fanout.md": "bbb886dc1ce0b21c5a6062c362e6e7ba1b02db9ea2d759c93c7f4026d11eccaa",
+    "dataset/campaign_briefs/flipkart.md": "7750970e019af676e4735e8989629e09dfc4967a3a5d38f0c405cfee8b32f9c6",
+    "dataset/campaign_briefs/github.md": "0fd1e3716e4b1989337e1fbffca585ba31b608dc6775e6e600b0285c1c778dd3",
+    "dataset/campaign_briefs/hersheys.md": "a68f5a0bda12cd1dfc7ba835b1c20ab6d93f409de2e837952ed48adaf42b037d",
+    "dataset/campaign_briefs/ikea.md": "e2c5bd7ba5a33c7a538599179248cf0805e7cce4ef5d6abad801d9b4560ed2e3",
+    "dataset/campaign_briefs/jbl.md": "cd588c3d4a38ebd998022ce65d18bb93ea9baf9849c6d62721d975ca63d7f32d",
+    "dataset/campaign_briefs/linkedin.md": "1eea082e911ecb13eba8a74d1355909589a4ea2d6ca3a25b19f44b47cc2abc5e",
+    "dataset/campaign_briefs/lovable.md": "bf6afd6dfbf23ca31140784b490afffb0e83e85cbe12ada9f36dcba70bbcd29b",
+    "dataset/campaign_briefs/nike.md": "44519453fdb6937cffaf9da4df907302c94db712bd446785a5ce50fd2b660793",
+    "dataset/campaign_briefs/nvidia.md": "664681f529e681b11c47ac71a03f8f229adf3bb1f90efefa843727319f8c3dda",
+    "dataset/campaign_briefs/postman.md": "d9bc59f77fa6e5d60023fd1eb09c134e4eee8c547baf4610366ae65eaa40a881",
+    "dataset/campaign_briefs/puma.md": "b957ed2ae610bca250fae305fc1f454746d95960d5ce22836369b5dd979ea00f",
+    "dataset/campaign_briefs/ramp.md": "c4316051c36947a2a2cb77248c119d7abc247d22685fc4ce7cc5bd084a414226",
+    "dataset/campaign_briefs/red-bull.md": "cd44fb77d5c300debc9d13176ce7c57cc10dabd318fcd4e8dfaef169b1aa9e55",
+    "dataset/campaign_briefs/renault.md": "c0192bb7b23c7d35cec81d9aae1b6e37f293c35894edce875edf1231a89cf689",
+    "dataset/campaign_briefs/samsung.md": "7ccd10922c1f3bad7d4a50a8793603166fc379b2658eabd98be1f3a55f1e83f6",
+    "dataset/campaign_briefs/starbucks.md": "3108d047b3f5196776d5e8185b3007d41d591e72b18d90da8377fc6d5a7cca71",
+    "dataset/campaign_briefs/stripe.md": "68367224fafeb26e19244b5144d7b38180779cd732b7b152284c2d63b9a646ff",
+    "dataset/campaign_briefs/target.md": "955131903398eb757b752dba613eeda372c37b9082ae1f652e347c9b2ebc5a60",
+    "dataset/case_scopes.sqlite": "ccfd591d053aedc31ed8deac245f63cdc1ffe395ec6df1a5864c911c165167c2",
+    "dataset/delivery_report.sqlite": "74f535b472627766b3ba6e24c1a17a5cf326e30935682937cc2584d9a31c78c1",
+    "dataset/marketing_requests.csv": "bd60db76ca825e5ef6a67da01a16fa73d169baba00bd3cff5865db974f10e5a4",
+    "dataset/outcome_reports.sqlite": "2fed5ee3fcdd6aaaf552dd4575508a0b2e94de55edee7746669274e71341bda0",
+    "dataset/secondary_reports.sqlite": "da862c65115f33fcae075259ef8ed88999cb7489e0d83e9be8035fd1f4389465",
+    "dataset/video_segment_metrics.sqlite": "3c71be2355289c034c7e5116a1d53a9e8c329f794718ecb0b58343cf759806b1"
+  }
+}
