@@ -1,0 +1,1 @@
+{"allocations": [], "unallocated_budget_usd": 155.0, "decision_metrics": [], "creative_recommendations": [], "comparisons": [], "evidence_refs": [{"source_id": "case_634", "detail": "$155.0 remaining and 8.0% maximum invalid_estimate_rate rate"}], "rationale": "No eligible ad-scope combinations meet the invalid_estimate_rate <= 8.0% limit. Full budget $155.00 unallocated."}
