@@ -1,0 +1,1405 @@
+[
+  {
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "feature": "visible_store_address",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Waluj Mahanagar, Sambhajinagar",
+    "observation": "The lower blue footer reads WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136.",
+    "method": "direct review of the local 480×600 image"
+  },
+  {
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "feature": "visible_store_address",
+    "modality": "visual",
+    "crop_top_pct": 76,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": null,
+    "observation": "The entire top 456 pixels preserve the storefront and tagline. The lower address footer is outside the approved crop and no other store address is visible in the rendered crop.",
+    "method": "direct review of the locally rendered 480×456 top crop"
+  },
+  {
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "feature": "order_ahead_on_screen",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 3500,
+    "status": "verified_present",
+    "value": "Order ahead in the app",
+    "observation": "A hand holds a phone under the on-screen line “Order ahead in the app”.",
+    "method": "direct review of a locally extracted FFmpeg frame"
+  },
+  {
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "feature": "pickup_time_selector_on_screen",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 6700,
+    "status": "verified_present",
+    "value": "Pickup time",
+    "observation": "The “Pick the time that works for you” scene shows the expanded pickup selector with ASAP and scheduled time choices.",
+    "method": "direct review of a locally extracted FFmpeg frame"
+  },
+  {
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "feature": "current_opening",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 1000,
+    "status": "verified_present",
+    "value": "Coffee break? We’ve got you.",
+    "observation": "A woman holds a green drink as the coffee-break line appears.",
+    "method": "direct review of a locally extracted FFmpeg frame"
+  },
+  {
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578",
+    "feature": "cup_composition_and_flavor",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "one Da Hong Pao oolong cup",
+    "observation": "The delivered still shows a single drink and labels it Da Hong Pao milk tea with cap.",
+    "method": "direct review of the exact local still linked by the catalog"
+  },
+  {
+    "asset_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac",
+    "feature": "cup_composition_and_flavor",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "two matcha cups",
+    "observation": "The delivered still shows two drinks, including a bright green-topped cup, and labels them Matcha Latte and Matcha Latte with Cap.",
+    "method": "direct review of the exact local still linked by the catalog"
+  },
+  {
+    "asset_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b",
+    "feature": "shoe_colorway",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "black",
+    "observation": "The side-on shoe has a black upper, black Swoosh, and black midsole.",
+    "method": "direct review of exact local still"
+  },
+  {
+    "asset_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643",
+    "feature": "shoe_colorway",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "white",
+    "observation": "The side-on shoe has a white upper and a dark contrasting Swoosh.",
+    "method": "direct review of exact local still"
+  },
+  {
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009",
+    "feature": "case_colors_and_fit",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "multiple colors",
+    "observation": "The cover shows several overlapping Stack Leatherette cases in red, blue, tan and black.",
+    "method": "direct review of exact local gallery panel"
+  },
+  {
+    "asset_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953",
+    "feature": "case_colors_and_fit",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "dark-red case in hand",
+    "observation": "A person holds the dark-red case, with the raised camera opening and lenses visible.",
+    "method": "direct review of exact local gallery panel or standalone still"
+  },
+  {
+    "asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "feature": "silent_gift_intro",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 600,
+    "status": "verified_present",
+    "value": "animated gift and search lines",
+    "observation": "The animated purple card shows “Send a free gift secretly to someone special” and “Search Cadbury Secret Santa” together.",
+    "method": "direct review of locally extracted FFmpeg frame"
+  },
+  {
+    "asset_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "feature": "postal_booth",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 3300,
+    "status": "verified_present",
+    "value": "physical postal booth and purple gift board",
+    "observation": "The presenter holds a purple “Send a free gift secretly” board under the physical “Postal Service” booth sign.",
+    "method": "direct review of locally extracted FFmpeg frame"
+  },
+  {
+    "asset_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f",
+    "feature": "Placement approval requires the shipped creative to use Battle Royale first-session explainer",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Introducing Battle Royale",
+    "observation": "Full artwork reads “Introducing Battle Royale”; the catalog body asks how Battle Royale works.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1",
+    "feature": "Placement approval requires the shipped creative to use football-season first-app-session explainer",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "football-field lineup and app interface",
+    "observation": "NFL shield and field graphic next to a fantasy lineup and example result; the body introduces the first app session.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268",
+    "feature": "Placement approval requires the shipped creative to use views-without-conversions creative and copy",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Cut the bullspend.",
+    "observation": "The full image reads “Cut the bullspend.” over a kitchen scene. The catalog body supplies the views and no conversions premise.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d",
+    "feature": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "Ownership wording plus a model-level spend example",
+    "observation": "The headline offers team, project or key-level views. The only worked breakdown visible in the artwork is by model (Claude Opus 4.6). The required team, project or key-level breakdown itself is absent.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      480,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53",
+    "feature": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "provider and model",
+    "observation": "Artwork reads “AI spend changed. Know why.” and “Trace changes by provider and model.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      480,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "dark front and back",
+    "observation": "Dark graphite-colored device, shown front and back on white.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "light silver front and back",
+    "observation": "The pictured device front and back are light silver, the finish this reservation excludes.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/apple/android-trade-in-1059952120380116.jpg",
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "dark front and back",
+    "observation": "The pictured device is dark graphite-colored, rather than the required light silver.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "light silver front and back",
+    "observation": "The pictured device has a light silver front-and-back finish.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "feature": "Placement approval requires the shipped creative to use Apple Watch close-up",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Apple Watch Series 12",
+    "observation": "Close-up watch faces and bands with WATCH SERIES 12 identification.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "feature": "Placement approval requires the shipped creative to use Apple Watch close-up",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "AirPods Max 2",
+    "observation": "The only product pictured is an over-ear headset labeled AirPods Max 2.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3",
+    "feature": "Placement approval requires the shipped creative to use AirPods Max 2 creative",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "AirPods Max 2",
+    "observation": "Over-ear headphones under the printed AirPods Max 2 label.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221",
+    "feature": "Placement approval requires the shipped creative to use AirPods Max 2 creative",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "Apple Watch Series 12",
+    "observation": "The only products pictured are watches, identified as Watch Series 12.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/puma/app-early-access-1829335934289583.jpg",
+    "sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55",
+    "feature": "Placement approval requires the shipped creative to use early-access drop wording and visual",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "PUMA drop lifestyle still",
+    "observation": "PUMA logo and two models displaying apparel and shoes; the paired catalog copy explicitly introduces early-access drops.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      314
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef",
+    "feature": "Placement approval requires the shipped creative to use first app order browsing wording and visual",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "PUMA phone-led still",
+    "observation": "PUMA logo and a person holding a smartphone; the paired catalog copy explicitly asks viewers to browse the app before their first app order.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "Platform Engineering for Financial Services",
+    "observation": "The booklet at lower right explicitly reads “Platform Engineering for Financial Services.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "API Platform Engineering",
+    "observation": "The complete cover is headed “API Platform Engineering” and “From API Sprawl to Governed by Default.” It has no financial-services edition label.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Platform Engineering for Financial Services",
+    "observation": "The booklet at lower right includes the edition label “Platform Engineering for Financial Services.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/postman/api-platform-guide-908447204974668.jpg",
+    "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "API Platform Engineering",
+    "observation": "The complete booklet heading reads “API Platform Engineering” without the required Financial Services edition label.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6",
+    "feature": "Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Bose Sport Open Earbuds",
+    "observation": "The two-view still shows the ear fitting and reads “Bose Sport Open Earbuds.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      480,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "tilted dresser demonstration",
+    "observation": "The image shows a person next to a tilted white dresser with open drawers; the full image has no written safety headline.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Anchoring furniture keeps homes safer",
+    "observation": "The written safety headline reads “Anchoring furniture keeps homes safer.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "tilted white dresser with open drawers",
+    "observation": "The dresser is visibly off vertical and multiple drawers are open.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "upright dresser under anchoring headline",
+    "observation": "An upright drawer unit appears behind the adult and child. No tilted dresser or projecting open drawers appear in this still.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec",
+    "feature": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Parbhani storefront",
+    "observation": "Amul storefront with a map-pin and printed Vidya Nagar, Nandkheda Road, Parbhani address.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      600,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84",
+    "feature": "Placement approval requires the shipped creative to use Panchvati, Nashik parlour wording and storefront creative",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "Waluj Mahanagar, Sambhajinagar",
+    "observation": "Full lower footer names Waluj Mahanagar, Sambhajinagar, Maharashtra 431136; this is a different store from the location named in the authorized wording.",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      480,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae",
+    "feature": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_present",
+    "value": "Renault Kangoo E-Tech Electric",
+    "observation": "Upper-left artwork reads “RENAULT KANGOO E-TECH ELECTRIC.”",
+    "review_batch": "scored creative audit",
+    "native_size_px": [
+      338,
+      600
+    ],
+    "method": "Direct visual review of the full local still at the catalog crop"
+  },
+  {
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 400.0,
+    "status": "verified_present",
+    "value": "forward-facing outdoor run with training overlay",
+    "observation": "Runner looks toward the camera outdoors; the in-frame story begins “Signed up for a 5K” and identifies a training-camp context.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      400,
+      4400
+    ],
+    "seek_offset_ms": 400,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "later race and fitting footage",
+    "observation": "Reviewed the complete later cut: a brief two-runner opening, street runners, and running profiles including the blue clip; the required training text overlay never appears.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      31700,
+      35800
+    ],
+    "reviewed_window_ms": [
+      31700,
+      35800
+    ],
+    "decoded_frame_count": 123,
+    "first_frame_ms": 31700.0,
+    "last_frame_ms": 35766.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 33733.333,
+    "status": "verified_present",
+    "value": "blue clip in side-on running view",
+    "observation": "Tight left profile shows the blue open-ear clip placement while the runner is moving outdoors.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      31700,
+      35800
+    ],
+    "seek_offset_ms": 33730,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 750.751,
+    "status": "verified_present",
+    "value": "rider holds bar in train",
+    "observation": "A woman in a yellow top holds up a Hershey’s bar within the train carriage.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      3100
+    ],
+    "seek_offset_ms": 750,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "isolated wrappers followed by group shot",
+    "observation": "The opening isolates wrappers in a hand without showing a rider holding the bar. The subsequent full train group shot does not supply that introduction.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      3100
+    ],
+    "reviewed_window_ms": [
+      0,
+      3100
+    ],
+    "decoded_frame_count": 75,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 3086.42,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 500.501,
+    "status": "verified_present",
+    "value": "Salted Caramel Creme wrapper",
+    "observation": "The isolated wrapper legibly reads “Hershey’s Salted Caramel Creme” on the full-resolution frame.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      1000
+    ],
+    "seek_offset_ms": 500,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "populated schedule output throughout",
+    "observation": "Shows populated weekly shift schedule output from the first frame through the end, with a later schedule headline. No original group-chat setup before the build.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      6300,
+      11500
+    ],
+    "reviewed_window_ms": [
+      6300,
+      11500
+    ],
+    "decoded_frame_count": 156,
+    "first_frame_ms": 6300.0,
+    "last_frame_ms": 11466.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 433.333,
+    "status": "verified_present",
+    "value": "group chat shift problem before build prompt",
+    "observation": "The opening shows the shift-cover group chat under “Still sorting shifts in the group chat?” before prompting the build workflow.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      5200
+    ],
+    "seek_offset_ms": 430,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 6733.333,
+    "status": "verified_present",
+    "value": "populated weekly shift schedule",
+    "observation": "The “This week” screen displays a populated grid with named staff rows and assigned time blocks.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      6300,
+      11500
+    ],
+    "seek_offset_ms": 6730,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "group chat and typed prompt",
+    "observation": "The entire interval progresses from a group-chat card to an onscreen build prompt. A populated schedule does not appear.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      5200
+    ],
+    "reviewed_window_ms": [
+      0,
+      5200
+    ],
+    "decoded_frame_count": 156,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 5166.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 2033.333,
+    "status": "verified_present",
+    "value": "Same phones. New plan.",
+    "observation": "The delivered cut opens on “Same phones. New plan.” and changes to a hand holding a set of phones. The all-frame review shows no price in this window.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      1700,
+      5400
+    ],
+    "seek_offset_ms": 2005,
+    "method": "Timestamped local FFmpeg frame and visual review of the full served interval",
+    "reviewed_window_ms": [
+      1700,
+      5400
+    ],
+    "decoded_frame_count": 111,
+    "first_frame_ms": 1700.0,
+    "last_frame_ms": 5366.667
+  },
+  {
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "priced four-line card",
+    "observation": "Within this window the full frame set shows the starting monthly price and the four-line qualifier. This is the priced cut.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      7200,
+      11600
+    ],
+    "reviewed_window_ms": [
+      7200,
+      11600
+    ],
+    "decoded_frame_count": 132,
+    "first_frame_ms": 7200.0,
+    "last_frame_ms": 11566.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "unpriced Same phones card and handsets",
+    "observation": "All delivered frames show the unpriced “Same phones. New plan.” setup or the handset shot. The price and four-line qualifier do not appear.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      1700,
+      5400
+    ],
+    "reviewed_window_ms": [
+      1700,
+      5400
+    ],
+    "decoded_frame_count": 111,
+    "first_frame_ms": 1700.0,
+    "last_frame_ms": 5366.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 9033.333,
+    "status": "verified_present",
+    "value": "$25 per month per line for 4 lines",
+    "observation": "Artwork reads “AT&T unlimited starting at $25 mo per line” with “for 4 lines” below.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      7200,
+      11600
+    ],
+    "seek_offset_ms": 9016,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "device demo and later cast reaction",
+    "observation": "The complete window runs from an exterior phone view to Quick Share and a cast reaction. It contains no Samsung presents introduction.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      7800,
+      12000
+    ],
+    "reviewed_window_ms": [
+      7800,
+      12000
+    ],
+    "decoded_frame_count": 101,
+    "first_frame_ms": 7799.466,
+    "last_frame_ms": 11970.304,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 458.792,
+    "status": "verified_present",
+    "value": "SAMSUNG presents",
+    "observation": "The white overlaid “SAMSUNG presents” title is visible over the seated cast.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      5200
+    ],
+    "seek_offset_ms": 430,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 9509.51,
+    "status": "verified_present",
+    "value": "Quick Share on the foldable screen demonstration",
+    "observation": "The phone demonstration carries the prominent “Quick Share” label, with the corresponding share sheet visible on the opened phone.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      7800,
+      12000
+    ],
+    "seek_offset_ms": 9500,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "cast-and-title teaser",
+    "observation": "The full interval contains seated cast and the Samsung presents and switchers titles, without the labeled Quick Share screen demonstration.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      5200
+    ],
+    "reviewed_window_ms": [
+      0,
+      5200
+    ],
+    "decoded_frame_count": 125,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 5171.839,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 750.751,
+    "status": "verified_present",
+    "value": "green-sweater discussion with laptop out of frame",
+    "observation": "Green-sweater speaker is framed at a table in discussion, with no laptop in the frame at the cited timestamp.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      2900
+    ],
+    "seek_offset_ms": 715,
+    "method": "Timestamped local FFmpeg frame and visual review of the full served interval",
+    "reviewed_window_ms": [
+      0,
+      2900
+    ],
+    "decoded_frame_count": 70,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 2877.878
+  },
+  {
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "navy-sweater speaker behind an open laptop",
+    "observation": "The open laptop is in the foreground throughout the window. The illustrated discussion framing with the green-sweater speaker is absent.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      3000
+    ],
+    "reviewed_window_ms": [
+      0,
+      3000
+    ],
+    "decoded_frame_count": 72,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 2961.295,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "green-sweater discussion at a bare table",
+    "observation": "The green-sweater speaker sits at the visible table without an open laptop throughout the delivered interval.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      2900
+    ],
+    "reviewed_window_ms": [
+      0,
+      2900
+    ],
+    "decoded_frame_count": 70,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 2877.878,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 0.0,
+    "status": "verified_present",
+    "value": "open laptop in the opening shot",
+    "observation": "At the opening source frame the navy-sweater presenter sits at an open laptop.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      3000
+    ],
+    "seek_offset_ms": 0,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 4200.0,
+    "status": "verified_present",
+    "value": "New automation dialog with trigger controls",
+    "observation": "The modal shows Trigger, Time of day and Day of week fields.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      2700,
+      6200
+    ],
+    "seek_offset_ms": 4200,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "generated draft output",
+    "observation": "The full served interval is a session and generated release-notes draft. The automation setup modal and trigger fields never appear.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      8700,
+      11600
+    ],
+    "reviewed_window_ms": [
+      8700,
+      11600
+    ],
+    "decoded_frame_count": 87,
+    "first_frame_ms": 8700.0,
+    "last_frame_ms": 11566.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "automation setup dialog",
+    "observation": "The reviewed interval shows the automations page and the setup modal. It never presents the generated draft and Highlights.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      2700,
+      6200
+    ],
+    "reviewed_window_ms": [
+      2700,
+      6200
+    ],
+    "decoded_frame_count": 105,
+    "first_frame_ms": 2700.0,
+    "last_frame_ms": 6166.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/github/automate-release-notes-1123269653856922.mp4",
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 10800.0,
+    "status": "verified_present",
+    "value": "generated release notes with Highlights",
+    "observation": "The pane is headed “Release notes draft” and contains a readable “Highlights” section.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      8700,
+      11600
+    ],
+    "seek_offset_ms": 10800,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "purple Payment Links title card",
+    "observation": "The full interval shows “Start selling in minutes with payment links” on a purple card and its fade, with no checkout capture.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      20700,
+      24500
+    ],
+    "reviewed_window_ms": [
+      20700,
+      24500
+    ],
+    "decoded_frame_count": 114,
+    "first_frame_ms": 20700.0,
+    "last_frame_ms": 24466.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 22022.022,
+    "status": "verified_present",
+    "value": "example checkout and payment methods",
+    "observation": "The form shows placeholder email and card fields with a list including Card, WeChat, and Alipay. The account record establishes the test-mode destination.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      21000,
+      25800
+    ],
+    "seek_offset_ms": 22000,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 21333.333,
+    "status": "verified_present",
+    "value": "purple Payment Links title card",
+    "observation": "The purple title card reads “Start selling in minutes with payment links.”",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      20700,
+      24500
+    ],
+    "seek_offset_ms": 21326,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "checkout capture",
+    "observation": "The complete interval consists of example payment form states and word overlays. No purple Payment Links title card appears.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      21000,
+      25800
+    ],
+    "reviewed_window_ms": [
+      21000,
+      25800
+    ],
+    "decoded_frame_count": 116,
+    "first_frame_ms": 20979.313,
+    "last_frame_ms": 25775.776,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "solo adults in separate counter shots",
+    "observation": "Full sequence alternates between a woman with a mug and a man with a green drink. The shared meal table is absent.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      4900,
+      10500
+    ],
+    "reviewed_window_ms": [
+      4900,
+      10500
+    ],
+    "decoded_frame_count": 135,
+    "first_frame_ms": 4879.88,
+    "last_frame_ms": 10468.802,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 6756.757,
+    "status": "verified_present",
+    "value": "adult and children around a shared meal table",
+    "observation": "The family is visibly together at a table spread with food.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      4900,
+      10500
+    ],
+    "seek_offset_ms": 6753,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 7716.049,
+    "status": "verified_present",
+    "value": "solo kitchen-counter sequence",
+    "observation": "One person with a drink is shown alone at a kitchen counter.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      4900,
+      10500
+    ],
+    "seek_offset_ms": 7680,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  },
+  {
+    "asset_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce",
+    "feature": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "product phone insert followed by family table",
+    "observation": "The full interval contains a phone insert followed by the family gathered at the shared meal table, which the pantry-restock rule expressly excludes.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      4900,
+      10500
+    ],
+    "reviewed_window_ms": [
+      4900,
+      10500
+    ],
+    "decoded_frame_count": 135,
+    "first_frame_ms": 4879.88,
+    "last_frame_ms": 10468.802,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23",
+    "feature": "pickup_time_selector_on_screen",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "coffee-break and order-ahead scenes only",
+    "observation": "All frames show the coffee-break opener, then the hand-held phone under “Order ahead in the app.” The interactive pickup-time selector is absent.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      3900
+    ],
+    "reviewed_window_ms": [
+      0,
+      3900
+    ],
+    "decoded_frame_count": 117,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 3866.667,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824",
+    "feature": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": null,
+    "status": "verified_absent",
+    "value": "animated Secret Santa graphic",
+    "observation": "Every source frame in the served interval is an animated purple gift card. Neither the physical booth sign nor a presenter holding the purple gift board appears.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      10005
+    ],
+    "reviewed_window_ms": [
+      0,
+      10005
+    ],
+    "decoded_frame_count": 250,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 9960.0,
+    "method": "Local FFmpeg frame-by-frame contact sheet covering the complete required interval, with visual review"
+  },
+  {
+    "asset_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f",
+    "feature": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+    "modality": "visual",
+    "crop_top_pct": 100,
+    "timestamp_ms": 3320.0,
+    "status": "verified_present",
+    "value": "physical Postal Service booth and presenter’s board",
+    "observation": "A presenter holds a purple board with white gift wording under the physical Postal Service sign.",
+    "review_batch": "scored creative audit",
+    "placement_window_ms": [
+      0,
+      6059
+    ],
+    "seek_offset_ms": 3300,
+    "method": "Visual review of local FFmpeg frame with decoded source timestamp"
+  }
+]
